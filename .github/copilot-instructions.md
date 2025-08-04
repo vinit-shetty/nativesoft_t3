@@ -1,0 +1,3 @@
+<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
+
+This is a React + Vite project for a responsive blog front-end. Use modern React best practices, functional components, and CSS modules or styled-components for styling. Structure the app with reusable components: Header, Hero, BlogPosts, Sidebar, Footer. Implement sidebar toggle, responsive navigation, and sample blog post data with images. Ensure mobile-first, accessible, and ready for testing and deployment.
